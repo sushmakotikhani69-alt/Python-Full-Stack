@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmileBright Dental | Professional Care</title>
+    <style>
+        :root {
+            --primary-blue: #3498db;
+            --dark-blue: #2c3e50;
+            --light-bg: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 10%;
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--dark-blue);
+        }
+
+        .logo span {
+            color: var(--primary-blue);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-blue);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+
+        
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(44, 62, 80, 0.7), rgba(44, 62, 80, 0.7)), 
+                        url('https://www.shutterstock.com/image-photo/closeup-female-patient-showing-her-260nw-2567584081.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+    
+        #services {
+            padding: 80px 10%;
+            background: var(--white);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.5rem;
+            color: var(--dark-blue);
+        }
+
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--light-bg);
+            padding: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: var(--primary-blue);
+        }
+
+
+        #appointment {
+            padding: 80px 10%;
+            background: var(--light-bg);
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-blue);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            border: none;
+            width: 100%;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+        }
+
+        #message {
+            margin-top: 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        footer {
+            background: var(--dark-blue);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Smile<span>Bright</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#appointment">Appointment</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <h1>Your Smile, Our Priority</h1>
+        <p>Expert dental care for the whole family in a comfortable environment.</p>
+        <a href="#appointment" class="btn" style="width: auto;">Book Your Visit Today</a>
+    </header>
+
+    <section id="services">
+        <h2 class="section-title">Specialized Services</h2>
+        <div class="services-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=400" alt="Checkup">
+                <div class="card-content">
+                    <h3>General Checkup</h3>
+                    <p>Comprehensive exams and professional cleaning to keep your oral health at its best.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=400" alt="Cosmetic">
+                <div class="card-content">
+                    <h3>Cosmetic Dentistry</h3>
+                    <p>From whitening to veneers, we help you achieve the confident smile you've always wanted.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://radiantdentalcare.in/wp-content/uploads/2024/07/dental-implants-all-on-four-single-tooth-full-mouth-2.jpg" alt="Surgery">
+                <div class="card-content">
+                    <h3>Oral Surgery</h3>
+                    <p>Safe and painless procedures for implants, extractions, and restorative care.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="appointment">
+        <div class="form-container">
+            <h2>Request an Appointment</h2>
+            <form id="dentalForm">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <select id="service" required>
+                    <option value="">Select Service</option>
+                    <option value="Checkup">General Checkup</option>
+                    <option value="Whitening">Teeth Whitening</option>
+                    <option value="Surgery">Oral Surgery</option>
+                </select>
+                <input type="date" id="date" required>
+                <button type="submit" class="btn">Confirm Booking</button>
+            </form>
+            <div id="message"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SmileBright Dental Clinic. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+
+        document.getElementById('dentalForm').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+
+            const name = document.getElementById('name').value;
+            const date = document.getElementById('date').value;
+            const service = document.getElementById('service').value;
+            const messageDiv = document.getElementById('message');
+
+
+            if (name && date && service) {
+                messageDiv.style.color = "#27ae60";
+                messageDiv.innerHTML = `Success! Appointment for <strong>${service}</strong> confirmed for <strong>${name}</strong> on ${date}.`;
+                
+            
+                this.reset();
+            } else {
+                messageDiv.style.color = "#e74c3c";
+                messageDiv.innerText = "Please complete all fields.";
+            }
+        });
+    </script>
+</body>
+</html>
